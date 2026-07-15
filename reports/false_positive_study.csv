@@ -1,0 +1,5 @@
+method,decision_rate,mean_stop_n,correct_rate
+fixed_frequentist,0.0425,1500.0,
+peeking_frequentist,0.2345,1261.95,
+fixed_bayesian,0.193,1500.0,
+peeking_bayesian,0.4845,1078.6125,
